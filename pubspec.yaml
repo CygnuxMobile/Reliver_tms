@@ -1,0 +1,76 @@
+name: reliver_tms
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_screenutil: ^5.9.3
+  dio: ^5.9.0
+  permission_handler: ^12.0.1
+  shared_preferences: ^2.5.3
+  fluttertoast: ^9.0.0
+  dropdown_search: ^5.0.6
+  qr_code_scanner_plus: ^2.0.14
+  audioplayers: ^6.5.1
+  loader_overlay: ^5.0.0
+  geolocator: ^14.0.2
+  firebase_crashlytics: ^5.0.5
+  another_stepper:
+    path: plugin/another_stepper-1.2.2
+  sqflite: ^2.4.2
+  flutter_switch: ^0.3.2
+  image_picker: ^1.2.1
+  image: ^4.5.4
+  connectivity_plus: ^6.1.5
+  logger: ^2.6.2
+  get: ^4.7.3
+  toggle_switch: ^2.3.0
+  cached_network_image: ^3.4.1
+  photo_view: ^0.15.0
+  gallery_saver_plus: ^3.2.9
+  info_widget: ^1.0.0
+  intl: ^0.20.2
+  firebase_core: ^4.2.1
+  google_fonts: ^6.3.3
+  firebase_database: ^12.1.0
+  flutter_blue_classic: ^0.1.0
+  pub_semver: ^2.2.0
+  internet_connection_checker: ^3.0.1
+  cupertino_icons: ^1.0.8
+  syncfusion_flutter_datepicker: ^31.2.16
+  location: ^8.0.1
+  font_awesome_flutter: ^10.12.0
+  in_app_update: ^4.2.5
+  cloud_firestore: ^6.1.0
+  url_launcher: ^6.3.2
+  flutter_easyloading: ^3.0.5
+  photo_manager: ^3.9.0
+  video_player: ^2.11.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: "^0.13.1"
+  flutter_lints: ^6.0.0
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/relivr.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/videos/
+    - assets/images/
+    - assets/images/loginimages/
+    - assets/images/dashboardimages/
+    - assets/images/attendance_image/
+    - assets/audio/
