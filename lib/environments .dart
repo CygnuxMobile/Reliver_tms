@@ -1,7 +1,7 @@
 abstract class AppEnvironments {
-  static String baseurl = "http://103.166.62.117:44399/";
+  static String baseurl = "https://relivrapi.cygnux.in/";
   static String title = "Relivr";
-  static String version = 'v 29.04.26';
+  static String version = 'v 07.04.26';
   static List<String> dashBordList = [
     'quickDocket',
     'gcn',
@@ -14,6 +14,7 @@ abstract class AppEnvironments {
     // 'stockUpdate',
     // 'pod',
     // 'unloadingSheet',
+
     // 'attendance',
     // 'tracking',
     // 'drs',
